@@ -115,5 +115,5 @@ Tested via Power BI Desktop's **View as Role** feature (`wc.manager@company.co.z
 **Siphesihle Ntwanambi**  
 *Certified Microsoft Power BI Data Analyst & Power Platform Fundamentals (PL-900)*  
 * 📍 Cape Town / Somerset West, South Africa  
-* 🔗 [LinkedIn Profile](https://linkedin.com)  
+* 🔗 [LinkedIn Profile](https://www.linkedin.com/in/siphesihle-ntwanambi-281196188/)  
 * 💻 [GitHub Portfolio](https://github.com/siphesihle252)
