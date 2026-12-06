@@ -1,9 +1,12 @@
 # Power-BI-Project
 # 📊 South African Retail Sales & Data Governance Dashboard (Power BI)
 
-![Page 1: Executive]()
-![Page 2: Audit]()
-![Star Schema]()
+![Page 1: Executive]<img width="1600" height="900" alt="Page 1_Executive" src="https://github.com/user-attachments/assets/28a42247-1279-4d0b-a98e-170e2d8b2263" />
+
+![Page 2: Audit]<img width="1600" height="900" alt="Page 2_Audit" src="https://github.com/user-attachments/assets/946bb68e-28e5-4976-a93a-017eb43dfb5b" />
+
+![Star Schema]<img width="1600" height="900" alt="Star Schema" src="https://github.com/user-attachments/assets/11d9d64b-e127-4a8b-a7ee-9b510babf045" />
+
 
 ## 📌 Project Overview
 An end-to-end Business Intelligence solution designed to track retail sales performance, profit margins, and regional store operations across South Africa (Western Cape, Gauteng, KwaZulu-Natal, and Eastern Cape). 
