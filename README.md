@@ -1,10 +1,9 @@
 # Power-BI-Project
 # 📊 South African Retail Sales & Data Governance Dashboard (Power BI)
 
-![Power BI](https://shields.io)
-![DAX](https://shields.io)
-![Power Query](https://shields.io)
-![SQL](https://shields.io)
+![Page 1: Executive]()
+![Page 2: Audit]()
+![Star Schema]()
 
 ## 📌 Project Overview
 An end-to-end Business Intelligence solution designed to track retail sales performance, profit margins, and regional store operations across South Africa (Western Cape, Gauteng, KwaZulu-Natal, and Eastern Cape). 
