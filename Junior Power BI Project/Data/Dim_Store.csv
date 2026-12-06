@@ -1,0 +1,11 @@
+Store_ID,Store_Name,Region,City,Manager_Email
+101,Somerset Mall Flagship,Western Cape,Somerset West,wc.manager@retailco.co.za
+102,Canal Walk Hub,Western Cape,Cape Town,wc.manager@retailco.co.za
+103,V&A Waterfront Store,Western Cape,Cape Town,wc.manager@retailco.co.za
+104,Tyger Valley Centre,Western Cape,Bellville,wc.manager@retailco.co.za
+105,Sandton City Flagship,Gauteng,Johannesburg,gp.manager@retailco.co.za
+106,Mall of Africa Hub,Gauteng,Midrand,gp.manager@retailco.co.za
+107,Menlyn Park Store,Gauteng,Pretoria,gp.manager@retailco.co.za
+108,Gateway Theatre Store,KwaZulu-Natal,Durban,kzn.manager@retailco.co.za
+109,Pavilion Express,KwaZulu-Natal,Westville,kzn.manager@retailco.co.za
+110,Baywest Mall Store,Eastern Cape,Gqeberha,ec.manager@retailco.co.za

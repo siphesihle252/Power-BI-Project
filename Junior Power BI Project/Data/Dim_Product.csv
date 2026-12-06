@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Unit_Cost,List_Price
+501,"ProBook Laptop 15""",Electronics,Computers,TechPro,8500.0,12999.0
+502,"UltraBook Slim 14""",Electronics,Computers,TechPro,11200.0,16499.0
+503,Wireless Ergonomic Mouse,Electronics,Accessories,LogiTechSA,220.0,499.0
+504,Mechanical Keyboard RGB,Electronics,Accessories,LogiTechSA,650.0,1299.0
+505,27-Inch 4K UHD Monitor,Electronics,Displays,ViewMax,4100.0,6299.0
+506,24-Inch Office Monitor,Electronics,Displays,ViewMax,1950.0,2999.0
+507,Noise-Cancelling Headphones,Audio,Headsets,SoundWave,1750.0,2899.0
+508,Bluetooth Portable Speaker,Audio,Speakers,SoundWave,580.0,999.0
+509,USB-C Multiport Docking Station,Electronics,Accessories,ConnectX,720.0,1349.0
+510,1TB External NVMe SSD,Storage,Drives,DataVault,1100.0,1899.0
+511,Smart Fitness Watch,Wearables,Smartwatches,PulseFit,1400.0,2499.0
+512,1080p HD Webcam,Electronics,Accessories,LogiTechSA,420.0,849.0
